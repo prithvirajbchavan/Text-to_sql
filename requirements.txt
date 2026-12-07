@@ -1,0 +1,16 @@
+# --- UI & data (all free / open source) ---
+gradio>=4.44.0,<6
+pandas>=2.0
+openpyxl>=3.1          # .xlsx upload support
+sqlglot>=25.0          # SQL parsing for the safety guard
+
+# --- Local open-weights inference (Hugging Face) ---
+transformers>=4.44
+accelerate>=0.33
+torch>=2.1             # preinstalled on Google Colab; nothing extra downloaded there
+
+# --- Dev / CI ---
+pytest>=8.0
+
+# --- Optional (GPU only, enables 4-bit 7B model on a free T4) ---
+# pip install bitsandbytes
